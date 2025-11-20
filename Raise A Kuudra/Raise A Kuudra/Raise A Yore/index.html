@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <link rel="stylesheet" href="look.css">
+  <script defer src="nieco.js"></script>
+
+  <title>Raise A Kuudra</title>
+</head>
+<body>
+  <header>
+    <h1>Kuudra</h1>
+    <h6>TIER: <span id="TIER">Basic</span></h6>
+  </header>
+
+  <!--img-->
+  <section>
+    <img width="500" src="kuudra.png" alt="kuudra">
+  </section>
+
+  <!--buttons-->
+  <section>
+    <button id="feeding" type="button" class="button-78" onclick="change('hunger')">FEED</button>
+    <button id="battle" type="button" class="button-78" onclick="change('boredom')">BATTLE</button>
+    <button id="rest" type="button" class="button-78" onclick="change('energy')">REST</button>
+  </section>
+
+  <!--text-->
+  <section>
+    <p>Hunger: <span id="hunger">0</span></p>
+    <p>Boredom: <span id="boredom">0</span></p>
+    <p>Energy: <span id="energy">100</span></p>
+  </section>
+  
+  <section>
+    <button id="changeBackgroundButton" type="button" class="button-78" onclick="changeBackground(arena)">ARENA</button>
+    <button id="changeBackgroundButton" type="button" class="button-78" onclick="changeBackground(feedingArea)">FEEDING GROUNDS</button>
+    <button id="changeBackgroundButton" type="button" class="button-78" onclick="changeBackground(theNest)">THE NEST</button>
+    <button id="changeBackgroundButton" type="button" class="button-78" onclick="changeBackground(outside)">OUTSIDE</button>
+    
+  </section>
+
+</body>
+</html>
